@@ -1,0 +1,142 @@
+@charset 'UTF-8';
+
+body {
+    background-color: rgba(0, 0, 0, 0.849);
+
+/* header e a parte do cabeçalho pra nomes r boas vindas */
+}
+
+header {
+    background-color: dimgray;
+    text-align: center;
+}
+
+header > h1 {
+    color: #ffffff;
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 15px;
+   
+}
+
+header p {
+    color: #ffffff;
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin: 15px;
+    padding: 10px;
+
+ 
+/* nav e menu de navegaçao tipo: menu suporte e etc */
+}
+
+header > nav {
+   background-color: #262626;
+   padding: 15px;
+   margin-top: 15px;
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 15px;
+  
+}
+
+header a {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 2px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header a:hover {
+    background-color: #008000;
+    color: #ffffff;
+    transform: scale(1.05);
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+main {
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+main > h2 {
+    color: #262626;
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 15px;
+}
+
+main img {
+   width: 250px; 
+   height: 200px;
+   object-fit: contain;
+   margin: 10px;
+   border-radius: 10px;
+}
+
+main section {
+    background-color: #eeeeee;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+main section div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+main section h3 {
+    color: #262626;
+    font-size: 20px;
+    margin: 10px;
+}
+
+main section p {
+    color: #008000;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+main a {
+    display: inline-block;
+    background-color: #008000;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+}
+
+    main section a:hover {
+    background-color: #004d00;
+    transform: scale(1.05);
+    transition: 0.3s;
+    }
+
+    footer {
+    background-color: #262626;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin: 8px;
+}
